@@ -4,7 +4,7 @@
 Summary:	Notification system based on libnotify
 Name:		python-notify
 Version:	0.3.1
-Release:	7
+Release:	8
 License:	LGPLv2
 Group:		Development/Python
 Url:		https://pypi.org/project/notify/
@@ -14,6 +14,7 @@ BuildRequires:	pkgconfig(libffi)
 BuildRequires:	pkgconfig(libnotify)
 BuildRequires:	pkgconfig(python3)
 BuildRequires:	python-setuptools
+BuildRequires:  python-fissix
 
 %description
 This is the python version of the desktop notification framework.
